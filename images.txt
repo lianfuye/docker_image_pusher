@@ -8,5 +8,7 @@
 #--------------------------------------------------------
 #rustfs/rustfs:1.0.0-alpha.76
 #redis:8
-#postgres:18-alpine
-postgres:15-alpine
+775495797/easyaccounts-mysql:2.7.0
+775495797/easyaccounts-nginx:4.1.0
+775495797/easyaccounts-server:2.7.0
+775495797/easyaccounts-ai:1.2.0
